@@ -58,12 +58,12 @@ An integrated IoT system combining sensors, cloud computing, and mobile applicat
 
 ```
 ┌─────────────────────────────────────────────────────────┐
-│              Smart Waste Bin System                      │
+│              Smart Waste Bin System                    │
 │  ┌──────────────────────────────────────────────────┐  │
 │  │  HC-SR04 Ultrasonic Sensor                       │  │
 │  │  (Measures bin fill level)                       │  │
 │  └──────────────────────────────────────────────────┘  │
-│                      ↓                                   │
+│                      ↓                                 │
 │  ┌──────────────────────────────────────────────────┐  │
 │  │  ESP8266 Microcontroller                         │  │
 │  │  - Process sensor data                           │  │
@@ -76,9 +76,9 @@ An integrated IoT system combining sensors, cloud computing, and mobile applicat
                       ↓
 ┌─────────────────────────────────────────────────────────┐
 │         ThingSpeak Cloud Platform                       │
-│  - Real-time data storage                              │
-│  - Visualization dashboards                            │
-│  - API endpoints for mobile apps                       │
+│  - Real-time data storage                               │
+│  - Visualization dashboards                             │
+│  - API endpoints for mobile apps                        │
 └─────────────────────────────────────────────────────────┘
                       ↓
          ┌────────────┴────────────┐
@@ -461,9 +461,10 @@ Key citations from research paper:
 ## 👥 Team Members
 
 - **Keyur Amit Chauhan** - keyurchauhan15@gmail.com
+- **Labdhi Doshi** - labdhidoshi323@gmail.com
 - **Shaunak Amit Sinkar** - shaunaksinkar@gmail.com
 - **Tanisa Belel** - tanisabelel@gmail.com
-- **Labdhi Doshi** - labdhidoshi323@gmail.com
+
 
 **Institution:** Thakur College of Engineering and Technology, Mumbai, India
 
